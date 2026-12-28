@@ -1,0 +1,52 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{margin:0;background:#fff;color:#292929;font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+a{color:inherit;text-decoration:none}
+.container{width:min(920px,90%);margin:auto}
+header{background:#fff;border-bottom:1px solid #e8e8e8;position:sticky;top:0;z-index:5}
+.header-inner{width:min(1000px,92%);height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:9px;direction:ltr;font-size:15px;font-weight:700;letter-spacing:1px}
+.brand small{display:block;font-size:9px;letter-spacing:2px;color:#777;font-weight:400}
+.delta{font-size:25px;color:#ad8c4f}
+nav{display:flex;gap:22px;font-size:13px;color:#555}
+nav a:hover{color:#a27e3d}
+#menuButton{display:none;background:none;border:0;font-size:22px;color:#333}
+.welcome{padding:80px 0 75px;background:#f5f5f3;border-bottom:1px solid #e9e9e6}
+.small-title{font-size:13px;color:#96763d;margin:0}
+h1{font-size:clamp(30px,5vw,47px);direction:ltr;text-align:right;letter-spacing:1px;margin:8px 0 0;color:#242424}
+.motto{font-size:18px;margin:0 0 8px;color:#8e713f}
+.intro-text{color:#666;font-size:14px;margin:0 0 22px}
+.button,.order{display:inline-block;background:#ad8c4f;color:white;padding:8px 17px;border-radius:4px;font-size:13px}
+.button:hover,.order:hover{background:#8e713f}
+.section{padding:55px 0}
+.section h2{font-size:25px;margin:0 0 15px;border-right:3px solid #ad8c4f;padding-right:12px}
+.about-text,.section-desc{font-size:14px;color:#666;max-width:760px;margin:0 0 20px}
+.muted{background:#f7f7f6;border-top:1px solid #eee;border-bottom:1px solid #eee}
+.service{background:#fff;border:1px solid #e5e5e5;border-radius:6px;padding:20px 22px;margin:15px 0}
+.service h3{font-size:17px;margin:0 0 4px}
+.service p{font-size:13px;color:#777;margin:0 0 10px}
+.prices{list-style:none;padding:0;margin:10px 0 14px}
+.prices li{display:flex;justify-content:space-between;gap:15px;padding:7px 0;border-bottom:1px solid #eee;font-size:12px}
+.prices li:last-child{border-bottom:0}
+.prices span{color:#666}.prices b{color:#8e713f;white-space:nowrap}
+.order{padding:6px 13px;font-size:12px}
+.rules{padding-right:22px;color:#555;font-size:13px}
+.rules li{padding:6px 0}
+.bio{display:inline-block;background:#f4f1e9;border-right:3px solid #ad8c4f;padding:8px 13px;margin:7px 0;color:#5d4a2b}
+.note{font-size:12px;color:#888}
+.contacts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.contacts>div{border:1px solid #e5e5e5;padding:16px;border-radius:5px;display:flex;flex-direction:column;align-items:flex-start}
+.contacts span{font-size:12px;color:#888}
+.contacts b{font-size:15px;direction:ltr}
+.contacts a{font-size:12px;color:#98783f;margin-top:5px}
+footer{background:#242424;color:#eee;padding:22px 0}
+footer .container{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+footer span,footer small{font-size:11px;color:#bbb}
+@media(max-width:700px){
+ .header-inner{height:62px}.header-inner nav{display:none;position:absolute;top:62px;right:0;left:0;background:white;padding:12px 5%;border-bottom:1px solid #ddd;flex-direction:column;gap:4px}
+ .header-inner nav.open{display:flex}#menuButton{display:block}
+ .welcome{padding:60px 0}.section{padding:42px 0}
+ .contacts{grid-template-columns:1fr}
+ .prices li{font-size:11px}
+ footer .container{display:block}footer span{display:block;margin:5px 0}
+}
